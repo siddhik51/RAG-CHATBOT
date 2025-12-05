@@ -1,0 +1,2 @@
+This project implements a Retrieval-Augmented Generation (RAG) system without using OpenAI or paid APIs.
+It extracts text from PDFs, creates embeddings, stores them in a FAISS vector store, and exposes a FastAPI endpoint to query the data.
